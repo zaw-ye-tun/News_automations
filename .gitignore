@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache/venv
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime state
+state.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
